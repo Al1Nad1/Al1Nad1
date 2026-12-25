@@ -67,7 +67,7 @@
 <img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL" />
 
 #### DevOps & Version Control
-<img src="https://skillicons.dev/icons?i=docker,git&theme=dark" alt="Docker, Git" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,git&theme=dark" alt="Docker, Kubernetes, Git" />
 
 <br />
 
