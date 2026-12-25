@@ -55,7 +55,7 @@
 <div align="center">
 
 #### Programming Languages
-<img src="https://skillicons.dev/icons?i=cpp,go,java,py,js,ts&theme=dark" alt="C++, Go, Java, Python, JavaScript, TypeScript" />
+<img src="https://skillicons.dev/icons?i=cpp,go,java,py,js,ts,php&theme=dark" alt="C++, Go, Java, Python, JavaScript, TypeScript, PHP" />
 
 #### Frontend & Web
 <img src="https://skillicons.dev/icons?i=html,css,wordpress&theme=dark" alt="HTML, CSS, WordPress" />
