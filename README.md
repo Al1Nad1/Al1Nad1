@@ -89,7 +89,7 @@
       <code>Java</code> <code>PostgreSQL</code> <code>Docker</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Al1Nad1/dota2-telegram-bot"><strong>⚔️ dota2-telegram-bot</strong></a>
+      <a href="https://github.com/Al1Nad1/D2-MegaTracker"><strong>⚔️ D2-MegaTracker</strong></a>
       <br />
       <sub>A Telegram bot for fetching and tracking your Dota 2 match statistics directly from chat.</sub>
       <br /><br />
