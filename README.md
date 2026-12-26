@@ -97,19 +97,12 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <a href="https://github.com/Al1Nad1/CBIR-Project"><strong>🖼️ CBIR-Project</strong></a>
       <br />
       <sub>Content-Based Image Retrieval system implemented in Python for visual feature extraction and similarity search.</sub>
       <br /><br />
       <code>Python</code> <code>Computer Vision</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Al1Nad1/telegram"><strong>📡 telegram</strong></a>
-      <br />
-      <sub>Final Advanced Programming university project recreating core Telegram messaging workflows in Java.</sub>
-      <br /><br />
-      <code>Java</code> <code>SBU</code>
     </td>
   </tr>
 </table>
