@@ -19,7 +19,7 @@
 - 🎓 Computer Science Student at **Shahid Beheshti University (SBU)** — Tehran, Iran
 - 💻 Backend Developer at **Reverse Polarity** & Junior **DevOps** Engineer
 - ⚙️ Focused on backend systems, real-time networking, databases, and containerized deployments
-- 🎮 When I'm not shipping code or tuning Docker containers, you'll probably find me in a **Dota 2** match
+- 🎮 When I'm not dealing with code, you'll probably find me in a **Dota 2** match
 
 ---
 
