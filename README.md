@@ -82,14 +82,14 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Al1Nad1/Obliviongram"><strong>💬 Obliviongram</strong></a>
+      <a href="https://github.com/Al1Nad1/Obliviongram"><strong>Obliviongram</strong></a>
       <br />
       <sub>Real-time Telegram-inspired desktop messaging platform built with Java 21, JavaFX 21, TCP NDJSON sockets, PostgreSQL, and Docker.</sub>
       <br /><br />
       <code>Java</code> <code>PostgreSQL</code> <code>Docker</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Al1Nad1/D2-MegaTracker"><strong>⚔️ Aggro</strong></a>
+      <a href="https://github.com/Al1Nad1/D2-MegaTracker"><strong>Aggro</strong></a>
       <br />
       <sub>A Telegram bot for fetching and tracking your Dota 2 match statistics directly from chat.</sub>
       <br /><br />
@@ -98,7 +98,7 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://github.com/Al1Nad1/CBIR-Project"><strong>🖼️ CBIR-Project</strong></a>
+      <a href="https://github.com/Al1Nad1/CBIR-Project"><strong>CBIR-Project</strong></a>
       <br />
       <sub>Content-Based Image Retrieval system implemented in Python for visual feature extraction and similarity search.</sub>
       <br /><br />
